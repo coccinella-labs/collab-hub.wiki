@@ -36,7 +36,7 @@ The backend provides various endpoints for:
 - Educational queries with web search
 - GitHub repository and user analysis
 
-For detailed API docs, see the consolidatedServer.js file.
+For detailed API docs, see the `index.js` file.
 
 ## Security
 
