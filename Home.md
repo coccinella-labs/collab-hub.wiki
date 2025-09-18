@@ -28,10 +28,6 @@ analyze media with AI, and access learning materials.
 
 See the main repository README for installation and setup instructions.
 
-## Contributing
-
-Check CONTRIBUTING.md for guidelines on how to contribute to the project.
-
 ## API Documentation
 
 The backend provides various endpoints for:
@@ -52,7 +48,7 @@ This wiki will be expanded with more detailed documentation as the project grows
 
 Once created, you can manage the wiki via git:
 
-• Clone: git clone https://github.com/bniladridas/harper.wiki.git
+• Clone: git clone https://github.com/harpertoken/hub.wiki.git
 • Edit files, commit, push
 
-Repository: https://github.com/bniladridas/harper Consider updating remote URL.
+Repository: https://github.com/harpertoken/hub Consider updating remote URL.
